@@ -1,7 +1,7 @@
 # Intrace: Visual traceroute
 Visual traceroute app for Android.
 
-[![Downloads](https://img.shields.io/github/downloads/BlindZoneApps/intrace-apk/total.svg?color=blue?style=flat)](https://BlindZoneApps/intrace-apk/releases/latest) [![Version](https://img.shields.io/github/v/release/BlindZoneApps/intrace-apk??color=bluelabel=version)](https://BlindZoneApps/intrace-apk/releases)
+[![Downloads](https://img.shields.io/github/downloads/BlindZoneApps/intrace-apk/total.svg?color=blue&style=flat)](https://github.com/BlindZoneApps/intrace-apk/releases/latest) [![Version](https://img.shields.io/github/v/release/BlindZoneApps/intrace-apk?color=blue&label=version)](https://github.com/BlindZoneApps/intrace-apk/releases)
 
 Download Intrace apk
 
@@ -13,10 +13,11 @@ Download Intrace apk
 ## Screenshots
 <table>
   <tr>
-    <td><img src="assets/screen1.png" alt="Visual tracerouting"></td>
-    <td><img src="assets/screen2.png" alt="Trace process in app"></td>
-    <td><img src="assets/screen3.png" alt="Track nodes"></td>
-	</tr>
+    <td><img src="assets/screen1.png" alt="Visual traceroute on the map"></td>
+    <td><img src="assets/screen2.png" alt="Every hop to the destination"></td>
+    <td><img src="assets/screen3.png" alt="Server location on the map"></td>
+    <td><img src="assets/screen4.png" alt="Node details: ISP, location and latency"></td>
+  </tr>
 </table>
 
 ## Features
@@ -24,6 +25,9 @@ Download Intrace apk
 * Server location
 * Host name
 * Ping to server
+* ISP and ASN
+* Packet loss
+* Trace history
 
 ## Compatibility
 Latest version supports Android 8.0+ (Android APi 26+) and [legacy](https://github.com/BlindZoneApps/intrace-apk/releases/tag/2.10) version for Android 5.0+ (Android API 21+). All architectures.
